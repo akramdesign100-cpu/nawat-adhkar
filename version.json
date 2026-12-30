@@ -1,8 +1,8 @@
 {
- "code": 20,
- "name": "1.19",
- "notes": "خط ولون جديدان لأسماء المتون.",
- "url": "https://raw.githubusercontent.com/akramdesign100-cpu/nawat-adhkar/main/nawat-adhkar-1.19.apk",
- "sha256": "6019fecae5867a0599f038f6cb3180d6f3aee0f44ac4cabf44a074ec7f71315c",
- "size": 37228345
+ "code": 21,
+ "name": "1.20",
+ "notes": "متن «شروط الصلاة» في الفقه مكتوبا ومسموعا، وإعلان واضح عن التحديثات في الصفحة الأولى.",
+ "url": "https://raw.githubusercontent.com/akramdesign100-cpu/nawat-adhkar/main/nawat-adhkar-1.20.apk",
+ "sha256": "940fc82e2f0172328ee786f9b4102308d51dda4476c2030e672fe7cb4966d426",
+ "size": 37457793
 }
