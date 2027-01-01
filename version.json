@@ -1,8 +1,8 @@
 {
- "code": 21,
- "name": "1.20",
- "notes": "متن «شروط الصلاة» في الفقه مكتوبا ومسموعا، وإعلان واضح عن التحديثات في الصفحة الأولى.",
- "url": "https://raw.githubusercontent.com/akramdesign100-cpu/nawat-adhkar/main/nawat-adhkar-1.20.apk",
- "sha256": "940fc82e2f0172328ee786f9b4102308d51dda4476c2030e672fe7cb4966d426",
- "size": 37457793
+ "code": 22,
+ "name": "1.21",
+ "notes": "قائمة السور داخل المصحفين، وورد الختمة: مقداره وقائمة أوراده ومتابعته وساعة التذكير به.",
+ "url": "https://raw.githubusercontent.com/akramdesign100-cpu/nawat-adhkar/main/nawat-adhkar-1.21.apk",
+ "sha256": "c9714e0147ce88bbd306ad8a6815a41eab81d2e52bc92f2d6476105ea1cbfa1e",
+ "size": 37466045
 }
